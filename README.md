@@ -12,6 +12,7 @@ apps/
   zed-api-server.rs/    registry REST API
   zed-web-server.rs/    registry web UI (MASH)
   zed-clients/          seventeen maintained language targets, including C/C++/Zig, WASM, and TypeScript runtimes
+  zed-sidecar.rs/       Kubernetes sidecar service
   zed-sync/             offline-first sync engine
   zed-docs/             architecture and operator documentation
   zed-e2e/              browser and cross-service test suites
