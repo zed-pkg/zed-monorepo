@@ -133,7 +133,7 @@ def main() -> None:
             fail(f"README must name the TypeScript {runtime} runtime")
 
     check_zed_package()
-    print("zed-monorepo package boundary matches 9 exact gitlinks")
+    print(f"zed-monorepo package boundary matches {len(EXPECTED)} exact gitlinks")
 
 
 if __name__ == "__main__":
